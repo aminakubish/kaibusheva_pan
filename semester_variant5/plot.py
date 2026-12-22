@@ -41,7 +41,7 @@ def draw_chart(draw, box, title, xlabel, ylabel, xkey, ykey):
     dy = max(1.0, ymax - ymin)
     xmin = 0.0 if xkey in {"time_s", "distance_m"} else xmin - 0.03 * dx
     xmax += 0.03 * dx
-    ymin = 0.0 if ykey in {"alpha_deg", "fuel_kg"} else ymin - 0.05 * dy
+    ymin = 0.0 if ykey in {"alpha_deg", "fuel_kg", "altitude_m"} else ymin - 0.05 * dy
     ymax += 0.05 * dy
 
     def pos(p):

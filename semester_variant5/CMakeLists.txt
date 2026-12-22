@@ -1,5 +1,0 @@
-cmake_minimum_required(VERSION 3.16)
-project(semester_variant5 LANGUAGES CXX)
-set(CMAKE_CXX_STANDARD 17)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
-add_executable(semester_variant5 DZ.cpp)
