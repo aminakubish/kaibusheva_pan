@@ -4,7 +4,7 @@
 #include <sstream>
 #include <string>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class TelemetryFilter {
     std::vector<std::vector<std::string>> data;
     std::size_t removed=0;

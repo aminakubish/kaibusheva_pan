@@ -4,7 +4,7 @@
 #include <sstream>
 #include <string>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 struct TelemetryData { double time,altitude,speed,heading,fuel; };
 class TelemetryLogger {
     std::size_t fileNumber=1, recordsInFile=0;

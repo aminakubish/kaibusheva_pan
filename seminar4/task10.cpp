@@ -1,7 +1,7 @@
 #include <cmath>
 #include <iostream>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class DroneFlight {
     std::vector<double> x{0}, y{0};
     double totalDistance = 0;

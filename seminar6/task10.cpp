@@ -3,7 +3,7 @@
 #include <iostream>
 #include <string>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 struct Point{double time,velocity,altitude,distance,fuel;};
 class Trajectory{
     std::vector<Point> points;

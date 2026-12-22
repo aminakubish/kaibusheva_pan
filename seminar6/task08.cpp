@@ -4,7 +4,7 @@
 #include <numeric>
 #include <sstream>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class FuelAnalyzer{
     std::vector<double> time_data,fuel_data,rpm_data;
     std::vector<std::size_t> anomalies;

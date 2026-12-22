@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(seminar2 LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+foreach(n RANGE 1 10)
+    add_executable(seminar2_task${n} task${n}.cpp)
+endforeach()

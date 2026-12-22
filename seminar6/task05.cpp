@@ -3,7 +3,7 @@
 #include <map>
 #include <string>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class DataValidator {
     std::map<std::string,std::pair<double,double>> rules;
     std::vector<std::string> results;

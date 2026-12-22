@@ -4,7 +4,7 @@
 #include <iostream>
 #include <sstream>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class WaypointSorter{
     struct Waypoint{int id;double x,y,z;std::string name;double distance=0;};
     std::vector<Waypoint> waypoints;

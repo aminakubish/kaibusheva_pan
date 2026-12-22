@@ -3,7 +3,7 @@
 #include <iostream>
 #include <sstream>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 struct Target { int id; std::string name; double x,y,z,priority,distance; };
 class TargetManager {
     std::vector<Target> targets;

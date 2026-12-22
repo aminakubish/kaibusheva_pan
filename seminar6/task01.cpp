@@ -5,7 +5,7 @@
 #include <iostream>
 #include <sstream>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 struct Point { double time, x, y, z, speed; };
 class TrajectoryLogger {
     std::string filename;

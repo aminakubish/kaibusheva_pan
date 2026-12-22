@@ -4,7 +4,7 @@
 #include <iostream>
 #include <sstream>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 struct Waypoint { int id; double x,y,z,speed; std::string desc; };
 class WaypointManager {
     std::vector<Waypoint> route;

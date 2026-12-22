@@ -1,5 +1,5 @@
 #include <iostream>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class Trajectory {
     double startX, startY, angle;
 public:

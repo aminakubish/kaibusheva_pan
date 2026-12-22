@@ -5,7 +5,7 @@
 #include <stdexcept>
 #include <string>
 #include <vector>
-#include "../console_utf8.h"
+#include "../seminar2/console_utf8.h"
 class Aircraft {
     double mass=0,wingArea=0,cx=0,cy=0,maxThrust=0,specificConsumption=0;
 public:
