@@ -1,0 +1,12 @@
+*.exe
+trajectory.csv
+targets_result.txt
+telemetry_*.bin
+validation_report.txt
+telemetry_filtered.csv
+waypoints_sorted.csv
+fuel_report.txt
+trajectory_result.csv
+report.txt
+plot.gp
+optimization.txt

@@ -1,0 +1,6 @@
+mass=70000
+wing_area=113
+Cx=0.0275
+Cy=1.6
+max_thrust=258984
+specific_consumption=0.526
